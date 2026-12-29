@@ -34,7 +34,7 @@
     @keyframes rise { from { opacity: 0; transform: translateY(14px) } to { opacity: 1; transform: translateY(0) } }
     .caret { animation: blink 1s steps(1) infinite; }
     @keyframes blink { 50% { opacity: 0 } }
-    .line { stroke-dasharray: 420; stroke-dashoffset: 420; animation: draw 2.2s .6s ease forwards; }
+    .line { stroke-dasharray: 600; stroke-dashoffset: 600; animation: draw 2.2s .6s ease forwards; }
     @keyframes draw { to { stroke-dashoffset: 0 } }
     .pulse { animation: pulse 2.4s ease-in-out infinite; transform-origin: center; transform-box: fill-box; }
     @keyframes pulse { 0%,100% { opacity: .35 } 50% { opacity: 1 } }
@@ -54,7 +54,7 @@
     <rect class="rise d4" x="70" y="262" width="250" height="3" rx="1.5" fill="url(#accent)"/>
 
     <!-- right: code card -->
-    <g class="rise d3" transform="translate(845 58)">
+    <g transform="translate(845 58)"><g class="rise d3">
       <rect width="330" height="204" rx="14" fill="#0f172a" fill-opacity="0.85" stroke="#334155"/>
       <circle cx="22" cy="22" r="6" fill="#f87171"/>
       <circle cx="42" cy="22" r="6" fill="#fbbf24"/>
@@ -68,7 +68,7 @@
         <text x="42" y="162"><tspan fill="#7dd3fc">ship</tspan><tspan fill="#e2e8f0">: </tspan><tspan fill="#86efac">"Docker"</tspan><tspan fill="#e2e8f0">,</tspan></text>
         <text x="22" y="186"><tspan fill="#e2e8f0">};</tspan><tspan class="caret" fill="#5eead4"> ▍</tspan></text>
       </g>
-    </g>
+    </g></g>
 
     <!-- connector decoration -->
     <path class="line" d="M340 263 C 500 263, 620 300, 845 250" fill="none" stroke="url(#accent)" stroke-width="1.5" stroke-opacity="0.6"/>
