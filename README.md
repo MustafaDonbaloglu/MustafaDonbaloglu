@@ -59,8 +59,8 @@
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h4>🧾 Gravon — API &amp; Yönetim Paneli</h4>
-      TypeScript tabanlı REST API ve ona bağlı yönetim paneli, Docker ile canlıda.<br/><br/>
+      <h4>🧾 Gravon — API</h4>
+      TypeScript tabanlı REST API, Docker ile canlıda.<br/><br/>
       <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white"/>
       <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white"/>
       <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white"/>
