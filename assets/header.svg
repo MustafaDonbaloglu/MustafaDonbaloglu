@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1020"/>
+      <stop offset="1" stop-color="#111a33"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#5eead4"/>
+      <stop offset="0.5" stop-color="#60a5fa"/>
+      <stop offset="1" stop-color="#a78bfa"/>
+    </linearGradient>
+    <radialGradient id="glow1" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#60a5fa" stop-opacity="0.45"/>
+      <stop offset="1" stop-color="#60a5fa" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow2" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#a78bfa" stop-opacity="0.4"/>
+      <stop offset="1" stop-color="#a78bfa" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#ffffff" stroke-opacity="0.04" stroke-width="1"/>
+    </pattern>
+    <clipPath id="round"><rect width="1200" height="320" rx="18"/></clipPath>
+  </defs>
+  <style>
+    .f { font-family: 'Segoe UI', Inter, -apple-system, Helvetica, Arial, sans-serif; }
+    .m { font-family: 'JetBrains Mono', Consolas, 'Courier New', monospace; }
+    .float1 { animation: f1 9s ease-in-out infinite; }
+    .float2 { animation: f2 11s ease-in-out infinite; }
+    @keyframes f1 { 0%,100% { transform: translate(0,0) } 50% { transform: translate(40px,20px) } }
+    @keyframes f2 { 0%,100% { transform: translate(0,0) } 50% { transform: translate(-50px,-15px) } }
+    .rise { opacity: 0; animation: rise .9s cubic-bezier(.2,.7,.2,1) forwards; }
+    .d1 { animation-delay: .1s } .d2 { animation-delay: .35s } .d3 { animation-delay: .6s } .d4 { animation-delay: .85s }
+    @keyframes rise { from { opacity: 0; transform: translateY(14px) } to { opacity: 1; transform: translateY(0) } }
+    .caret { animation: blink 1s steps(1) infinite; }
+    @keyframes blink { 50% { opacity: 0 } }
+    .line { stroke-dasharray: 420; stroke-dashoffset: 420; animation: draw 2.2s .6s ease forwards; }
+    @keyframes draw { to { stroke-dashoffset: 0 } }
+    .pulse { animation: pulse 2.4s ease-in-out infinite; transform-origin: center; transform-box: fill-box; }
+    @keyframes pulse { 0%,100% { opacity: .35 } 50% { opacity: 1 } }
+  </style>
+
+  <g clip-path="url(#round)">
+    <rect width="1200" height="320" fill="url(#bg)"/>
+    <rect width="1200" height="320" fill="url(#grid)"/>
+    <circle class="float1" cx="980" cy="70" r="220" fill="url(#glow1)"/>
+    <circle class="float2" cx="760" cy="300" r="200" fill="url(#glow2)"/>
+
+    <!-- left: identity -->
+    <text class="m rise d1" x="70" y="92" font-size="16" fill="#5eead4">~/mustafa-donbaloglu $ whoami</text>
+    <text class="f rise d2" x="68" y="158" font-size="54" font-weight="700" fill="#f8fafc">Mustafa Donbaloğlu</text>
+    <text class="f rise d3" x="70" y="200" font-size="24" font-weight="600" fill="url(#accent)">Full Stack Developer</text>
+    <text class="f rise d4" x="70" y="238" font-size="17" fill="#94a3b8">Web · Mobil · API · DevOps — fikirden canlıya uçtan uca ürün geliştirme</text>
+    <rect class="rise d4" x="70" y="262" width="250" height="3" rx="1.5" fill="url(#accent)"/>
+
+    <!-- right: code card -->
+    <g class="rise d3" transform="translate(760 58)">
+      <rect width="370" height="204" rx="14" fill="#0f172a" fill-opacity="0.85" stroke="#334155"/>
+      <circle cx="22" cy="22" r="6" fill="#f87171"/>
+      <circle cx="42" cy="22" r="6" fill="#fbbf24"/>
+      <circle cx="62" cy="22" r="6" fill="#34d399"/>
+      <text class="m" x="300" y="27" font-size="12" fill="#64748b">dev.ts</text>
+      <g class="m" font-size="14">
+        <text x="22" y="64"><tspan fill="#c084fc">const</tspan><tspan fill="#e2e8f0"> mustafa = {</tspan></text>
+        <text x="42" y="90"><tspan fill="#7dd3fc">role</tspan><tspan fill="#e2e8f0">: </tspan><tspan fill="#86efac">"Full Stack"</tspan><tspan fill="#e2e8f0">,</tspan></text>
+        <text x="42" y="114"><tspan fill="#7dd3fc">front</tspan><tspan fill="#e2e8f0">: [</tspan><tspan fill="#86efac">"Next"</tspan><tspan fill="#e2e8f0">, </tspan><tspan fill="#86efac">"React"</tspan><tspan fill="#e2e8f0">],</tspan></text>
+        <text x="42" y="138"><tspan fill="#7dd3fc">back</tspan><tspan fill="#e2e8f0">: [</tspan><tspan fill="#86efac">"Node"</tspan><tspan fill="#e2e8f0">, </tspan><tspan fill="#86efac">"PostgreSQL"</tspan><tspan fill="#e2e8f0">],</tspan></text>
+        <text x="42" y="162"><tspan fill="#7dd3fc">ship</tspan><tspan fill="#e2e8f0">: </tspan><tspan fill="#86efac">"Docker"</tspan><tspan fill="#e2e8f0">,</tspan></text>
+        <text x="22" y="186"><tspan fill="#e2e8f0">};</tspan><tspan class="caret" fill="#5eead4"> ▍</tspan></text>
+      </g>
+    </g>
+
+    <!-- connector decoration -->
+    <path class="line" d="M340 263 C 480 263, 560 300, 760 250" fill="none" stroke="url(#accent)" stroke-width="1.5" stroke-opacity="0.6"/>
+    <circle class="pulse" cx="760" cy="250" r="4" fill="#a78bfa"/>
+  </g>
+</svg>
