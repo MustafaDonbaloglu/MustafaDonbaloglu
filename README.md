@@ -18,7 +18,8 @@
 
 ## 👨‍💻 Hakkımda
 
-- 🎓 **Kafkas Üniversitesi** — Yönetim Bilişim Sistemleri
+- 🎓 **Kafkas Üniversitesi** — Yönetim Bilişim Sistemleri (Lisans)
+- 📚 **Yönetim Bilişim Sistemleri — Yüksek Lisans** (devam ediyor)
 - 💼 **Uppartner**'da Full Stack Developer
 - 🧩 Kurumsal web siteleri, yönetim panelleri, REST API'ler, mobil uygulamalar ve otomasyon araçları geliştiriyorum
 - 🚀 Bir ürünü tasarımdan veritabanına, API'den Docker ile yayına kadar uçtan uca hayata geçiriyorum
