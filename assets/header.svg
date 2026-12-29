@@ -48,18 +48,18 @@
 
     <!-- left: identity -->
     <text class="m rise d1" x="70" y="92" font-size="16" fill="#5eead4">~/mustafa-donbaloglu $ whoami</text>
-    <text class="f rise d2" x="68" y="158" font-size="54" font-weight="700" fill="#f8fafc">Mustafa Donbaloğlu</text>
+    <text class="f rise d2" x="68" y="158" font-size="50" font-weight="700" fill="#f8fafc">Mustafa Donbaloğlu</text>
     <text class="f rise d3" x="70" y="200" font-size="24" font-weight="600" fill="url(#accent)">Full Stack Developer</text>
-    <text class="f rise d4" x="70" y="238" font-size="17" fill="#94a3b8">Web · Mobil · API · DevOps — fikirden canlıya uçtan uca ürün geliştirme</text>
+    <text class="f rise d4" x="70" y="238" font-size="16" fill="#94a3b8">Web · Mobil · API · DevOps — fikirden canlıya uçtan uca ürün geliştirme</text>
     <rect class="rise d4" x="70" y="262" width="250" height="3" rx="1.5" fill="url(#accent)"/>
 
     <!-- right: code card -->
-    <g class="rise d3" transform="translate(760 58)">
-      <rect width="370" height="204" rx="14" fill="#0f172a" fill-opacity="0.85" stroke="#334155"/>
+    <g class="rise d3" transform="translate(845 58)">
+      <rect width="330" height="204" rx="14" fill="#0f172a" fill-opacity="0.85" stroke="#334155"/>
       <circle cx="22" cy="22" r="6" fill="#f87171"/>
       <circle cx="42" cy="22" r="6" fill="#fbbf24"/>
       <circle cx="62" cy="22" r="6" fill="#34d399"/>
-      <text class="m" x="300" y="27" font-size="12" fill="#64748b">dev.ts</text>
+      <text class="m" x="262" y="27" font-size="12" fill="#64748b">dev.ts</text>
       <g class="m" font-size="14">
         <text x="22" y="64"><tspan fill="#c084fc">const</tspan><tspan fill="#e2e8f0"> mustafa = {</tspan></text>
         <text x="42" y="90"><tspan fill="#7dd3fc">role</tspan><tspan fill="#e2e8f0">: </tspan><tspan fill="#86efac">"Full Stack"</tspan><tspan fill="#e2e8f0">,</tspan></text>
@@ -71,7 +71,7 @@
     </g>
 
     <!-- connector decoration -->
-    <path class="line" d="M340 263 C 480 263, 560 300, 760 250" fill="none" stroke="url(#accent)" stroke-width="1.5" stroke-opacity="0.6"/>
-    <circle class="pulse" cx="760" cy="250" r="4" fill="#a78bfa"/>
+    <path class="line" d="M340 263 C 500 263, 620 300, 845 250" fill="none" stroke="url(#accent)" stroke-width="1.5" stroke-opacity="0.6"/>
+    <circle class="pulse" cx="845" cy="250" r="4" fill="#a78bfa"/>
   </g>
 </svg>
